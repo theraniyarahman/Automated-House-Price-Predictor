@@ -1,0 +1,5 @@
+outs:
+- md5: 5c50e033bfc32f0ae472c03ffc3f718e
+  size: 429337
+  hash: md5
+  path: house_price_cleaned.csv
